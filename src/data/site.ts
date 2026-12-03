@@ -17,9 +17,9 @@ export const site = {
   // Opens a Google Maps search for the business. Replace with the exact
   // Google Business Profile / reviews URL once the owner provides it.
   mapsUrl:
-    'https://www.google.com/maps/search/?api=1&query=C+%26+J+Auto+Repair+1233+Broad+St+Newark+NJ+07114',
+    'https://www.google.com/maps/place/Victoria+and+Sons+Auto+Repair/@40.7189958,-74.1849388,17z/data=!3m1!4b1!4m6!3m5!1s0x89c2530e06eb7af5:0x975c2a2fd5644e6f!8m2!3d40.7189958!4d-74.1823639!16s%2Fg%2F1tksjq82?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D+NJ+07114',
   reviewsUrl:
-    'https://www.google.com/maps/search/?api=1&query=C+%26+J+Auto+Repair+1233+Broad+St+Newark+NJ+07114',
+    'https://www.google.com/maps/place/Victoria+and+Sons+Auto+Repair/@40.7189958,-74.1849388,17z/data=!3m1!4b1!4m6!3m5!1s0x89c2530e06eb7af5:0x975c2a2fd5644e6f!8m2!3d40.7189958!4d-74.1823639!16s%2Fg%2F1tksjq82?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3Dk+NJ+07114',
 
   // Hero media. When `video` is set it plays muted, looping and inline.
   // `poster` shows while the video loads or if playback fails; set `video`

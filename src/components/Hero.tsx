@@ -137,7 +137,6 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* Reputation, scroll cue and concept-image note */}
         <div className="hero-fade mt-8 flex flex-wrap items-end justify-between gap-x-8 gap-y-4 border-t border-bone/15 pt-5 text-sm text-ash">
           <div className="flex items-center gap-3 text-base text-bone">
             <Star size={18} className="fill-signal text-signal" aria-hidden="true" />
@@ -161,7 +160,6 @@ export default function Hero() {
             <span>Scroll</span>
           </div>
 
-          <span className="text-ash/80">Concept visual. Not a photo of the shop.</span>
         </div>
       </div>
     </section>
